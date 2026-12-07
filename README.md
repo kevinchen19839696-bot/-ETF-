@@ -1,2 +1,7 @@
 # 存股族的分散風險迷思：台灣熱門高股息 ETF 成分股重疊度與產業集中度實證分析
 
+## My Question
+這些 ETF 是否過度集中於特定產業（如電子代工、半導體或航運），導致在特定景氣循環下面臨同步下跌的系統性風險？
+
+## Results
+https://github.com/kevinchen19839696-bot/-ETF-/blob/main/etf_overlap_industry_analysis.png?raw=true
