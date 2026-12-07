@@ -9,3 +9,4 @@ https://github.com/kevinchen19839696-bot/-ETF-/blob/main/etf_overlap_industry_an
 ##圖表解讀## 
 
 ##Notebook
+https://colab.research.google.com/drive/1PWtmi3KKb4Yt6U7jMR3ZaJj7oyv9Z7-d#scrollTo=ZdQovDKKKPka
