@@ -10,9 +10,9 @@
 本分析整理 `0056`、`00878`、`00919`、`00713` 等台灣熱門高股息 ETF 的成分股與產業分類資料，並計算成分股 Jaccard 重疊度與各 ETF 的 HHI 產業集中度。此資料集用於課程實作與視覺化分析，持股內容與產業分類會隨成分股調整與市場變動，不構成投資建議。
 
 ## Tools
- Python
- Gemini
- Colab
+1. Python
+2. Gemini
+3.Colab
 
 ## Results
 <img width="4466" height="1843" alt="image" src="https://github.com/user-attachments/assets/544baf8e-6493-4da9-9cc0-9c3f00c5a70c" />
