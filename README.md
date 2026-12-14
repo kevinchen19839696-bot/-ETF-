@@ -6,7 +6,9 @@
 ## Results
 https://github.com/kevinchen19839696-bot/-ETF-/blob/main/etf_overlap_industry_analysis.png?raw=true
 
-##圖表解讀## 
+##圖表解讀##
+<img width="4466" height="1843" alt="image" src="https://github.com/user-attachments/assets/544baf8e-6493-4da9-9cc0-9c3f00c5a70c" />
+
 
 ##Notebook
 https://colab.research.google.com/drive/1PWtmi3KKb4Yt6U7jMR3ZaJj7oyv9Z7-d#scrollTo=ZdQovDKKKPka
