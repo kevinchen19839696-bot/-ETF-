@@ -11,8 +11,8 @@
 
 ## Tools
 1. Python
-2. Gemini
-3. Colab
+2. Pandas
+3. Matplotlib
 
 ## Results
 <img width="4466" height="1843" alt="image" src="https://github.com/user-attachments/assets/544baf8e-6493-4da9-9cc0-9c3f00c5a70c" />
@@ -73,5 +73,13 @@ plt.savefig("etf_overlap_industry_analysis.png", dpi=300, bbox_inches="tight")
 
 這段程式在右邊子圖畫出各檔 ETF 的產業權重堆疊長條圖，並在每根長條上方標註對應的 HHI 值，讓看報告的人可以一眼看出「各 ETF 到底壓在哪些產業」以及「整體集中度有多高」，最後存成圖檔放進報告展示
 
+## How I Used GenAi
+我在發想分析指標（例如重疊度與產業集中度要看檔數還是權重）以及排解 pandas 分組與畫圖語法錯誤時，有使用 GenAI 協助提供思路與解釋程式邏輯。使用後我會實際跑過程式碼、核對加總結果是否合理，並確保每一段放上來的程式我都能用自己的話說明。
+
+## What I Learned
+透過這次專題，我學會了如何用 Python 整理多檔 ETF 的成分股與產業資料、計算重疊度與集中度指標並畫出圖表，也練習把分析流程與 Colab 連結整理到 GitHub 上
+
 ## Notebook
 https://colab.research.google.com/drive/1PWtmi3KKb4Yt6U7jMR3ZaJj7oyv9Z7-d#scrollTo=ZdQovDKKKPka
+
+## Project Demonstratiom Video
