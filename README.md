@@ -12,7 +12,7 @@
 ## Tools
 1. Python
 2. Gemini
-3.Colab
+3. Colab
 
 ## Results
 <img width="4466" height="1843" alt="image" src="https://github.com/user-attachments/assets/544baf8e-6493-4da9-9cc0-9c3f00c5a70c" />
