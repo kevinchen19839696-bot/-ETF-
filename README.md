@@ -43,6 +43,7 @@ hhi_series = ((industry_share / 100) ** 2).sum(axis=1).round(3)
 這段程式是為了回答「高股息 ETF 是否過度集中在特定產業」：先把各檔 ETF 在不同產業的權重加總並換算成百分比（industry_share），再用 HHI 集中度公式把各產業占比平方後加總，用來量化哪一檔 ETF 的產業配置更集中、更容易受單一景氣循環影響
 
 3. 視覺化成分股 Jaccard 重疊度熱力圖（第 101～109 行）
+
 sns.heatmap(
     overlap_matrix,
     annot=True,
@@ -55,7 +56,8 @@ sns.heatmap(
 )
 這段程式把各檔高股息 ETF 之間的成分股重疊度畫成熱力圖，用來檢視「同時買進多檔高股息 ETF 是否真的有分散持股」；顏色越深、數值越高，代表兩檔 ETF 的選股池越相似，重疊度越高
 
-4. 並排呈現產業分佈與 HHI 集中度數值（第 116～138 行）
+5. 並排呈現產業分佈與 HHI 集中度數值（第 116～138 行）
+
 industry_share.plot(
     kind="bar",
     stacked=True,
@@ -68,6 +70,7 @@ for idx, etf_name in enumerate(industry_share.index):
 
 plt.tight_layout()
 plt.savefig("etf_overlap_industry_analysis.png", dpi=300, bbox_inches="tight")
+
 這段程式在右邊子圖畫出各檔 ETF 的產業權重堆疊長條圖，並在每根長條上方標註對應的 HHI 值，讓看報告的人可以一眼看出「各 ETF 到底壓在哪些產業」以及「整體集中度有多高」，最後存成圖檔放進報告展示
 
 ## Notebook
