@@ -42,7 +42,7 @@ hhi_series = ((industry_share / 100) ** 2).sum(axis=1).round(3)
 
 這段程式是為了回答「高股息 ETF 是否過度集中在特定產業」：先把各檔 ETF 在不同產業的權重加總並換算成百分比（industry_share），再用 HHI 集中度公式把各產業占比平方後加總，用來量化哪一檔 ETF 的產業配置更集中、更容易受單一景氣循環影響
 
-3. 視覺化成分股 Jaccard 重疊度熱力圖（第 101～109 行）
+ 3. 視覺化成分股 Jaccard 重疊度熱力圖（第 101～109 行）
 
 sns.heatmap(
     overlap_matrix,
